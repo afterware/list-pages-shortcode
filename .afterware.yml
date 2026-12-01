@@ -1,0 +1,18 @@
+schema_version: 1
+slug: list-pages-shortcode
+name: List Pages Shortcode — Afterware
+upstream:
+  source: https://wordpress.org/plugins/list-pages-shortcode/
+  last_version: "1.7.7"
+  branch: upstream
+main_file: list-pages-shortcode.php
+requires:
+  php: "8.3.28"
+  wp: "6.8.3"
+build:
+  include: [SOURCE.md]
+  exclude: [tests]
+  js: none
+tests:
+  php: ["8.3.28", "8.6.0"]
+  wp: ["6.8.3", "7.1.5"]

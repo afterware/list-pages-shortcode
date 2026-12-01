@@ -1,0 +1,13 @@
+{
+  "slug": "list-pages-shortcode",
+  "version": "1.7.7",
+  "package_sha256": "867c8eadb78686f8d683e70c8468e65aa28330923062fb62c6b0f040304e72d4",
+  "tree_sha256": "6afa743fbb40537782eae1877aab4696d5708f893c7d65d6140c4c869352a3e0",
+  "changes": {},
+  "verified_files": 2,
+  "fixture_sha256": "a0022b28348297cd437f602965b9985018c25ca3ebe4cfee2b69317e41e222be",
+  "passed": true,
+  "wordpress": "7.1.5",
+  "php": "8.6.0",
+  "image": "wordpress@sha256:462758be945c1b380dccc4bb659decd8db7af45d0b7b124490839e658ffc28a4"
+}
